@@ -3,3 +3,7 @@
 - 2
 - 3
 - 4
+
+#### Help
+- Installation
+- Adding to your server
