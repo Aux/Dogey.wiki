@@ -4,8 +4,13 @@
 - [Dogey](https://github.com/Auxes/Dogey/wiki/Commands%5C-Dogey)
 - [GameStats](https://github.com/Auxes/Dogey/wiki/Commands%5C-GameStats)
 - [Information](https://github.com/Auxes/Dogey/wiki/Commands%5C-Information)
+- [Permissions](https://github.com/Auxes/Dogey/wiki/Commands%5C-Permissions)
 - [Search](https://github.com/Auxes/Dogey/wiki/Commands%5C-Search)
 - [Usage](https://github.com/Auxes/Dogey/wiki/Commands%5C-Usage)
+
+# Permissions
+- [Chat](https://github.com/Auxes/Dogey/wiki/Permissions%5C-Chat)
+- [Commands](https://github.com/Auxes/Dogey/wiki/Permissions%5C-Commands)
 
 # Help
 - [Installation](https://github.com/Auxes/Dogey/wiki/Installation)
