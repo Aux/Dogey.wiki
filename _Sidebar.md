@@ -8,5 +8,6 @@
 - [Usage](https://github.com/Auxes/Dogey/wiki/Commands%5C-Usage)
 
 # Help
-- Installation
-- Adding to your server
+- [Installation](https://github.com/Auxes/Dogey/wiki/Installation)
+- [Adding to your server](https://github.com/Auxes/Dogey/wiki/Installation)
+- [Libraries](https://github.com/Auxes/Dogey/wiki/Libraries)
