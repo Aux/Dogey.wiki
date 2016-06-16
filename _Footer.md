@@ -1,1 +1,1 @@
-For help and answers to any questions you might have, join Dogey's developer server [here](http://voice.auxesis.tv)!
+For help and answers to any questions you might have, join Dogey's developer Discord [here](http://voice.auxesis.tv)!
