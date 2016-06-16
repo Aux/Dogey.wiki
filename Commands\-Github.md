@@ -6,5 +6,5 @@ Module description.
 **||** - Specifies allowed parameters for the command.
 
 ##### General
-- command
+- command  
 *description*
