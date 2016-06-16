@@ -9,5 +9,5 @@
 
 # Help
 - [Installation](https://github.com/Auxes/Dogey/wiki/Installation)
-- [Adding to your server](https://github.com/Auxes/Dogey/wiki/Installation)
+- [Adding to your server](https://github.com/Auxes/Dogey/wiki/Installation#adding-dogey-to-your-server)
 - [Libraries](https://github.com/Auxes/Dogey/wiki/Libraries)
