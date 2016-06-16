@@ -3,6 +3,7 @@
 - [Custom](https://github.com/Auxes/Dogey/wiki/Commands%5C-Custom)
 - [Dogey](https://github.com/Auxes/Dogey/wiki/Commands%5C-Dogey)
 - [GameStats](https://github.com/Auxes/Dogey/wiki/Commands%5C-GameStats)
+- [Github](https://github.com/Auxes/Dogey/wiki/Commands%5C-Github)
 - [Information](https://github.com/Auxes/Dogey/wiki/Commands%5C-Information)
 - [Permissions](https://github.com/Auxes/Dogey/wiki/Commands%5C-Permissions)
 - [Search](https://github.com/Auxes/Dogey/wiki/Commands%5C-Search)
