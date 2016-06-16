@@ -2,7 +2,7 @@ These commands are available only in the server they are created in.
 
 **{}** - Required parameter  
 **[]** - Optional parameter  
-**...** - Indicates repeating parameters are allowed  
+**...** - Indicates a multi-word parameter
 **||** - Specifies allowed parameters for the command.  
 
 ##### General
@@ -13,10 +13,10 @@ These commands are available only in the server they are created in.
 *Returns a message randomly selected from the list of available messages for this command, or a specific message by index.*  
 
 ##### Management
-- create {custom} [message]  
+- create {custom} [message...]  
 *Create a new custom command, optionally specify the initial message for the command.*  
 
-- {custom}.add {message}  
+- {custom}.add {message...}  
 *Add a new message to an existing custom command.*  
 
 - {custom}.del {index}  
