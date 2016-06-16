@@ -15,5 +15,5 @@ These commands pull a player's data for a game using various API services availa
 - league {user}  
 *Get this user's League of Legends stats*
 
-- steamvalue {steamid|steamurl}
+- steamvalue {steamid|steamurl}  
 *Get the value of this user's Steam Library*
