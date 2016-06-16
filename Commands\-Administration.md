@@ -3,7 +3,7 @@ These commands are available only to users with kick/ban/move permissions on use
 **{}** - Required parameter  
 **[]** - Optional parameter  
 **...** - Indicates repeating parameters are allowed  
-**|** - Specifies allowed parameters for the command.
+**||** - Specifies allowed parameters for the command.
 
 ##### General
 - *kick {user}*  
