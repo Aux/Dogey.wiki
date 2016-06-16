@@ -6,5 +6,6 @@ These commands are available only to users with kick/ban/move permissions on use
 ##### General
 - *kick {user}*  
 Kicks the specified user.
+
 - *ban {user} [duration]*  
 Bans the specified user for an amount of time in minutes, or permanently if no duration is specified.
