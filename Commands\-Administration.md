@@ -2,7 +2,7 @@ These commands are available only to users with kick/ban/move permissions on use
 
 **{}** - Required parameter  
 **[]** - Optional parameter  
-**...** - Indicates repeating parameters are allowed  
+**...** - Indicates a multi-word parameter.  
 **||** - Specifies allowed parameters for the command.
 
 ##### General
