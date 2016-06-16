@@ -1,10 +1,9 @@
-# Index
-##### Commands
+# Commands
 - 1
 - 2
 - 3
 - 4
 
-#### Help
+# Help
 - Installation
 - Adding to your server
