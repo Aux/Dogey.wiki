@@ -1,11 +1,11 @@
 # Commands
-- Administration
-- Custom
-- Dogey
-- GameStats
-- Inforamation
-- Search
-- Usage
+- [Administration](https://github.com/Auxes/Dogey/wiki/Commands%5C-Administration)
+- [Custom](https://github.com/Auxes/Dogey/wiki/Commands%5C-Custom)
+- [Dogey](https://github.com/Auxes/Dogey/wiki/Commands%5C-Dogey)
+- [GameStats](https://github.com/Auxes/Dogey/wiki/Commands%5C-GameStats)
+- [Inforamation](https://github.com/Auxes/Dogey/wiki/Commands%5C-Information)
+- [Search](https://github.com/Auxes/Dogey/wiki/Commands%5C-Search)
+- [Usage](https://github.com/Auxes/Dogey/wiki/Commands%5C-Usage)
 
 # Help
 - Installation
