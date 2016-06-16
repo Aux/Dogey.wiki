@@ -25,3 +25,5 @@ These commands are available only in the server they are created in.
 - {custom}.count  
 *Returns the number of messages stored in this custom command*
 
+- {custom}.created  
+*Returns the date the command was created, and the user that created it.*
