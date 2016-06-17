@@ -6,7 +6,7 @@ These commands are available only to users with kick/ban/move permissions on use
 **||** - Specifies allowed parameters for the command.
 
 ##### General
-- reason {text}  
+- reason {text...}  
 *Logs a reason for the user's most recent kick, ban, or silence.*
 
 - kick {user}  
