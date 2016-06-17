@@ -22,6 +22,9 @@ These commands are available only to users with kick/ban/move permissions on use
 - erase {user} [number of messages]  
 *Clear a specific user's messages from the current channel.*
 
-- clean {links|bots|images|files} [number of messages]  
-*Clear all messages that match the available parameters from the current channel.*
+- clean {links|bots|files} [number of messages]  
+*Remove messages that match the available parameters from the current channel.  
+Links - Any message that contains a url.  
+Bots - Any message sent by a bot account.  
+Files - Any message that has an attached file.*  
 
