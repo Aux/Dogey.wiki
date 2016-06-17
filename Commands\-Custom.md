@@ -16,6 +16,9 @@ These commands are available only in the server they are created in.
 - create {custom} [message...]  
 *Create a new custom command, optionally specify the initial message for the command.*  
 
+- delete {custom}  
+*Permanently delete the custom command.* 
+
 - {custom}.add {message...}  
 *Add a new message to an existing custom command.*  
 
