@@ -13,6 +13,9 @@
 - [Chat](https://github.com/Auxes/Dogey/wiki/Permissions%5C-Chat)
 - [Commands](https://github.com/Auxes/Dogey/wiki/Permissions%5C-Commands)
 
+# General
+- [Console](https://github.com/Auxes/Dogey/wiki/General%5C-Console)
+
 # Help
 - [Installation](https://github.com/Auxes/Dogey/wiki/Installation)
 - [Adding to your server](https://github.com/Auxes/Dogey/wiki/Installation#adding-dogey-to-your-server)
