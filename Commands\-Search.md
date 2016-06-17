@@ -15,8 +15,8 @@ Module description.
 - usage module {module}  
 *Displays the total number of commands executed from this module.*
 
-- usage server [serverid]
+- usage server [serverid]  
 *Displays the total number of commands executed for this server.*
 
-- usage user [@User|UserID|Username}
+- usage user [@User|UserID|Username}  
 *Displays the total number of commands executed for this user.*
