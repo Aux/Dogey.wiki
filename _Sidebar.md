@@ -7,6 +7,7 @@
 - [Information](https://github.com/Auxes/Dogey/wiki/Commands%5C-Information)
 - [Permissions](https://github.com/Auxes/Dogey/wiki/Commands%5C-Permissions)
 - [Search](https://github.com/Auxes/Dogey/wiki/Commands%5C-Search)
+- [Translate](https://github.com/Auxes/Dogey/wiki/Commands%5C-Translate)
 - [Usage](https://github.com/Auxes/Dogey/wiki/Commands%5C-Usage)
 
 # Permissions
