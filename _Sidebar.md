@@ -16,6 +16,8 @@
 
 # General
 - [Console](https://github.com/Auxes/Dogey/wiki/General%5C-Console)
+- [Global Settings](https://github.com/Auxes/Dogey/wiki/General%5C-Global)
+- [Per Server Settings](https://github.com/Auxes/Dogey/wiki/General%5C-Server)
 
 # Help
 - [Installation](https://github.com/Auxes/Dogey/wiki/Installation)
