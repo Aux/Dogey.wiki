@@ -11,7 +11,7 @@
 
 # Permissions
 - [Structure](https://github.com/Auxes/Dogey/wiki/Permissions%5C-Structure)
-- [Nodes](https://github.com/Auxes/Dogey/wiki/Commands%5C-Nodes)
+- [Nodes](https://github.com/Auxes/Dogey/wiki/Permissions%5C-Nodes)
 
 # General
 - [Console](https://github.com/Auxes/Dogey/wiki/General%5C-Console)
