@@ -10,8 +10,8 @@
 - [Usage](https://github.com/Auxes/Dogey/wiki/Commands%5C-Usage)
 
 # Permissions
-- [Chat](https://github.com/Auxes/Dogey/wiki/Permissions%5C-Chat)
-- [Commands](https://github.com/Auxes/Dogey/wiki/Permissions%5C-Commands)
+- [Structure](https://github.com/Auxes/Dogey/wiki/Permissions%5C-Structure)
+- [Commands](https://github.com/Auxes/Dogey/wiki/Commands%5C-Permissions)
 
 # General
 - [Console](https://github.com/Auxes/Dogey/wiki/General%5C-Console)
