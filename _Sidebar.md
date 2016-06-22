@@ -1,4 +1,4 @@
-[<img src="http://i.imgur.com/r7MAAqn.png">](https://github.com/Auxes/Dogey/wiki/)
+[<img src="http://i.imgur.com/hBEvGjs.png">](https://github.com/Auxes/Dogey/wiki/)
 # Commands
 - [Administration](https://github.com/Auxes/Dogey/wiki/Commands%5C-Administration)
 - [Custom](https://github.com/Auxes/Dogey/wiki/Commands%5C-Custom)
