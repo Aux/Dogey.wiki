@@ -16,4 +16,4 @@ Insert instructions for setting up your own instance of Dogey here, eventually.
 #### Help
 
 - [Dogey Discord](google.com)
-- [Discord.Net Discord](google.com)
+- [Libaries Used](https://github.com/Auxes/Dogey/wiki/Libraries)
