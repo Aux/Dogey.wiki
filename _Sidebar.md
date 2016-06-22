@@ -1,3 +1,4 @@
+![Dogey Logo](http://i.imgur.com/r7MAAqn.png)
 # Commands
 - [Administration](https://github.com/Auxes/Dogey/wiki/Commands%5C-Administration)
 - [Custom](https://github.com/Auxes/Dogey/wiki/Commands%5C-Custom)
