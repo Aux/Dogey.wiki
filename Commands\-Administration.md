@@ -15,6 +15,9 @@ These commands are available only to users with kick/ban/move permissions on use
 - ban {user} [duration]  
 *Bans the specified user for an amount of time in minutes, or permanently if no duration is specified.*
 
+- bans {user}  
+*Shows the number of Dogey servers this user is banned from.*  
+
 - silence {user} [duration]  
 *Voice and text mute a user for an amount of time in minutes, or permanently if no duration is specified.*
 
