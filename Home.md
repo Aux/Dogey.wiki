@@ -1,3 +1,5 @@
+![Flower doge](http://i.imgur.com/hBEvGjs.png)
+
 Dogey is a bot for use with Discord but will hopefully expand to other media eventually. He is currently not available to be added to personal servers, but you can join http://voice.auxesis.tv to test some commands.
 
 #### Getting Started
