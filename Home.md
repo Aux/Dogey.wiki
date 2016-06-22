@@ -1,11 +1,11 @@
 Dogey is a bot for use with Discord but will hopefully expand to other media eventually. He is currently not available to be added to personal servers, but you can join http://voice.auxesis.tv to test some commands.
 
 #### Getting Started
-- [Adding to your server](google.com)
-- [Global Commands](google.com)
-- [Per Server Commands](google.com)
-- [Global Permissions](google.com)
-- [Per Server Permissions](google.com)
+- [Add to your server](https://www.google.com)
+- [Global Commands](https://github.com/Auxes/Dogey/wiki/Commands)
+- [Per Server Commands](https://github.com/Auxes/Dogey/wiki/Commands)
+- [Global Permissions](https://github.com/Auxes/Dogey/wiki/Permissions)
+- [Per Server Permissions](https://github.com/Auxes/Dogey/wiki/Permissions)
 
 #### Installation
 
