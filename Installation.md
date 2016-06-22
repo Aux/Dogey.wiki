@@ -1,6 +1,6 @@
 How to install and run your own instance of Dogey
 
-# Personal Instance
+### Personal Instance
 
 
-# Adding Dogey to your server.
+### Adding Dogey to your server.
