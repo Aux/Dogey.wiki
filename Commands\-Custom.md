@@ -41,6 +41,8 @@ These commands are available only in the server they are created in.
 *Returns information about who, when, and where this command was created.* 
 
 ##### Available Tags
+Command tags are not case sensitive.
+
 | Tag              | Value                         | 
 | ---------------- |:----------------------------- | 
 | %usernick%       | The command user's nickname.  | 
