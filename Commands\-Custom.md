@@ -42,7 +42,7 @@ These commands are available only in the server they are created in.
 
 ##### Available Tags
 | Tag              | Value                         | 
-| ----------------:|:----------------------------- | 
+| ---------------- |:----------------------------- | 
 | %usernick%       | The command user's nickname.  | 
 | %username%       | The command user's real name. | 
 | %userid%         | The command user's id.        | 
