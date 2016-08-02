@@ -1,16 +1,13 @@
 [<img src="http://i.imgur.com/r7MAAqn.png">](https://github.com/Auxes/Dogey/wiki/)
 # Commands
-- [Administration](https://github.com/Auxes/Dogey/wiki/Commands%5C-Administration)
-- [Commands](https://github.com/Auxes/Dogey/wiki/Commands%5C-Custom)
-- [Dogey](https://github.com/Auxes/Dogey/wiki/Commands%5C-Dogey)
-- [GameStats](https://github.com/Auxes/Dogey/wiki/Commands%5C-GameStats)
-- [Information](https://github.com/Auxes/Dogey/wiki/Commands%5C-Information)
-- [Search](https://github.com/Auxes/Dogey/wiki/Commands%5C-Search)
+- [Guild](https://github.com/Auxes/Dogey/wiki/Commands%5C-Guild)
+- [Moderation](https://github.com/Auxes/Dogey/wiki/Commands%5C-Moderation)
+- [General](https://github.com/Auxes/Dogey/wiki/Commands%5C-General)
+- [Other](https://github.com/Auxes/Dogey/wiki/Commands%5C-Other)
+- [Custom](https://github.com/Auxes/Dogey/wiki/Commands%5C-Custom)
 
 # General
 - [Console](https://github.com/Auxes/Dogey/wiki/General%5C-Console)
-- [Global Settings](https://github.com/Auxes/Dogey/wiki/General%5C-Global)
-- [Per Server Settings](https://github.com/Auxes/Dogey/wiki/General%5C-Server)
 
 # Help
 - [Installation](https://github.com/Auxes/Dogey/wiki/Installation)
