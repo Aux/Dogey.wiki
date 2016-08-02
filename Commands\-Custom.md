@@ -5,10 +5,7 @@ These commands are available only in the server they are created in.
 **...** - Indicates a multi-word parameter  
 **||** - Specifies allowed parameters for the command.  
 
-##### General
-- {custom} [index]  
-*Returns a message randomly selected from the list of available messages for this command, or a specific message by index.*  
-
+##### Management
 - commands  
 *Displays a list of all custom commands that are available on the current server.*  
 
@@ -25,4 +22,20 @@ These commands are available only in the server they are created in.
 *Create a new custom command.*  
 
 - commands delete|remove {command}  
-*Deletes the specified custom command.* 
+*Deletes the specified custom command.*  
+
+##### General
+- {custom} [index]  
+*Returns a randomly selected message from the list of available messages, or one that matches the specified index.*  
+
+- {custom}.raw {index}  
+*Returns the raw text version of the message at the specified index.* 
+
+- {custom}.add {message...}  
+*Add a new message to the command.* 
+
+- {custom}.del {index}  
+*Delete the message at the specified index.* 
+
+- {custom}.info  
+*Returns information about who, when, and where this command was created.* 
