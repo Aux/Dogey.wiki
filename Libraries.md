@@ -1,1 +1,6 @@
-Libraries Dogey uses to function.
+Dogey relies on these libraries for it's functions.
+
+Discord.Net
+Newtonsoft.Json
+Google.Apis
+Ncalc
