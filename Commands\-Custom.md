@@ -5,7 +5,7 @@ These commands are available only in the server they are created in.
 **...** - Indicates a multi-word parameter  
 **||** - Specifies allowed parameters for the command.  
 
-##### Management
+#### Management
 - commands  
 *Displays a list of all custom commands that are available on the current server.*  
 
@@ -24,7 +24,7 @@ These commands are available only in the server they are created in.
 - commands delete|remove {command}  
 *Deletes the specified custom command.*  
 
-##### General
+#### General
 - {custom} [index]  
 *Returns a randomly selected message from the list of available messages, or one that matches the specified index.*  
 
@@ -40,7 +40,7 @@ These commands are available only in the server they are created in.
 - {custom}.info  
 *Returns information about who, when, and where this command was created.* 
 
-##### Available Tags
+#### Available Tags
 Command tags are not case sensitive.
 
 | Tag              | Value                         | 
