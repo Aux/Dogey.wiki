@@ -6,27 +6,23 @@ These commands are available only in the server they are created in.
 **||** - Specifies allowed parameters for the command.  
 
 ##### General
-- commands  
-*Displays a list of all custom commands that are available on the current server.*  
-
 - {custom} [index]  
 *Returns a message randomly selected from the list of available messages for this command, or a specific message by index.*  
 
-##### Management
-- create {custom} [message...]  
-*Create a new custom command, optionally specify the initial message for the command.*  
+- commands  
+*Displays a list of all custom commands that are available on the current server.*  
 
-- delete {custom}  
-*Permanently delete the custom command.* 
+- commands deleted|removed  
+*Displays a list of commands that have been deleted in the past 7 days.*  
 
-- {custom}.add {message...}  
-*Add a new message to an existing custom command.*  
+- commands restore {command}  
+*Restore a recently deleted command (this will make the restorer the owner).*  
 
-- {custom}.del {index}  
-*Delete a message from an existing custom command at the specified index.*  
+- commands find|search {text}  
+*Displays a list of all custom commands that match the provided text.*  
 
-- {custom}.count  
-*Returns the number of messages stored in this custom command*
+- commands create|new {command} {message...}  
+*Create a new custom command.*  
 
-- {custom}.created  
-*Returns the date the command was created, and the user that created it.*
+- commands delete|remove {command}  
+*Deletes the specified custom command.* 
